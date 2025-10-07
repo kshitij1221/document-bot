@@ -126,8 +126,8 @@ if uploaded_file and st.button("Convert"):
 
 Kshitij Singh
 AI Developer & Python Engineer
-🔗 LinkedIn
- · 💻 GitHub
+techyuvarj221@gmail.com
+ 
 
 Passionate about building AI-driven tools that make complex data simple and actionable.
 
